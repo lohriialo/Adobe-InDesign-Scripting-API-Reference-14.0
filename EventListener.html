@@ -1,0 +1,3371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="copyright" content="(C) Copyright 2025" />
+<meta name="DC.rights.owner" content="(C) Copyright 2025" />
+<meta name="generator" content="DITA-OT" /><meta name="DC.type" content="topic" />
+<meta name="DC.title" content="EventListener" />
+<meta name="DC.format" content="XHTML" />
+<meta name="DC.identifier" content="d1e26498" />
+<link rel="stylesheet" type="text/css" href="commonltr.css" />
+<title>EventListener</title>
+<link rel="stylesheet" type="text/css" href="styles/main.css" />
+<script type="text/javascript" src="scripts/main.js"></script>
+</head>
+<body id="d1e26498">
+
+   <h1 class="title topictitle1" id="ariaid-title1">
+      <span class="keyword">EventListener</span>
+   </h1>
+
+   <div class="body">
+      <p class="p description">An event listener.</p>
+
+      <p class="p quicklinks">
+         Go to <strong class="ph b">
+            <a class="xref" href="#d1e26498__iProps">Property Listing</a>
+         </strong> | <strong class="ph b">
+            <a class="xref" href="#d1e26498__iMethods">Method Listing</a>
+         </strong>
+      </p>
+
+      <div class="section"><h2 class="title sectiontitle">Methods:</h2>
+         
+         <p class="p">
+            <a class="xref" href="#d1e26498__d1e28731">extractLabel</a>,  <a class="xref" href="#d1e26498__d1e28754">getElements</a>,  <a class="xref" href="#d1e26498__d1e28766">insertLabel</a>,  <a class="xref" href="#d1e26498__d1e28794">remove</a>,  <a class="xref" href="#d1e26498__d1e28799">toSource</a>,  <a class="xref" href="#d1e26498__d1e28810">toSpecifier</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Objects:</h2>
+         
+         <p class="p">
+            <a class="xref" href="Boolean.html#d1e4783">Boolean</a>, <a class="xref" href="File.html#d1e5280">File</a>, <a class="xref" href="Number.html#d1e4548">Number</a>, <a class="xref" href="String.html#d1e3790">String</a>, </p>
+
+      </div>
+
+      <div class="section" id="d1e26498__iProps"><h2 class="title sectiontitle">Property Listing</h2>
+         
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all"><colgroup><col style="width:20%" /><col style="width:10%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e121">
+                        <p class="p">Property</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e127">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e133">
+                        <p class="p">Access</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e139">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">eventType</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The name of the event.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">handler</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="File.html#d1e5280">File</a>
+                        </p>
+
+                        <p class="p">JavaScriptFunction</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The handler to invoke when the event occurs. Can return: File or JavaScript Function.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">id</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The unique ID of the EventListener.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">index</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The index of the EventListener within its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">isValid</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">Returns true if the object specifier resolves to valid objects.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">label</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">A property that can be set to any string.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">name</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The name of the EventListener; this is an alias to the EventListener's label property.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">parent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="AdjustLayoutPreference.html#d1e274958">AdjustLayoutPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AlignDistributePreference.html#d1e344524">AlignDistributePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AnchoredObjectDefault.html#d1e315864">AnchoredObjectDefault</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AnchoredObjectSetting.html#d1e316144">AnchoredObjectSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AngleCombobox.html#d1e492807">AngleCombobox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AngleEditbox.html#d1e495316">AngleEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AnimationBehavior.html#d1e156423">AnimationBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AnimationSetting.html#d1e344799">AnimationSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Application.html#d1e35773">Application</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Article.html#d1e239491">Article</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ArticleChild.html#d1e240837">ArticleChild</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ArticleMember.html#d1e240223">ArticleMember</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Asset.html#d1e245472">Asset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AssignedStory.html#d1e24998">AssignedStory</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Assignment.html#d1e24130">Assignment</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AutoCorrectPreference.html#d1e273730">AutoCorrectPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="AutoCorrectTable.html#d1e465058">AutoCorrectTable</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BackgroundTask.html#d1e41090">BackgroundTask</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BaselineFrameGridOption.html#d1e316636">BaselineFrameGridOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Behavior.html#d1e149353">Behavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BevelAndEmbossSetting.html#d1e326543">BevelAndEmbossSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BlendingSetting.html#d1e324518">BlendingSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Book.html#d1e50627">Book</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BookContent.html#d1e51985">BookContent</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Bookmark.html#d1e95013">Bookmark</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BorderPanel.html#d1e497846">BorderPanel</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="BuildingBlock.html#d1e101313">BuildingBlock</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Bullet.html#d1e475516">Bullet</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Button.html#d1e109920">Button</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ButtonPreference.html#d1e338669">ButtonPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CaptionMetadataVariablePreference.html#d1e319538">CaptionMetadataVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Cell.html#d1e359407">Cell</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CellStyle.html#d1e373264">CellStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CellStyleGroup.html#d1e375602">CellStyleGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CellStyleMapping.html#d1e349109">CellStyleMapping</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Change.html#d1e465587">Change</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChangeGlyphPreference.html#d1e305001">ChangeGlyphPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChangeGrepPreference.html#d1e300108">ChangeGrepPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChangeObjectPreference.html#d1e305273">ChangeObjectPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChangeTextPreference.html#d1e295215">ChangeTextPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChangeTransliteratePreference.html#d1e307883">ChangeTransliteratePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChapterNumberPreference.html#d1e342600">ChapterNumberPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ChapterNumberVariablePreference.html#d1e318045">ChapterNumberVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CharStyleMapping.html#d1e349689">CharStyleMapping</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Character.html#d1e384489">Character</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CharacterStyle.html#d1e448914">CharacterStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CharacterStyleGroup.html#d1e472129">CharacterStyleGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CheckBox.html#d1e118329">CheckBox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CheckboxControl.html#d1e488303">CheckboxControl</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CjkGridPreference.html#d1e320824">CjkGridPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ClearFormBehavior.html#d1e162679">ClearFormBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ClipboardPreference.html#d1e339959">ClipboardPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ClippingPathSettings.html#d1e265238">ClippingPathSettings</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Color.html#d1e57948">Color</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ColorGroup.html#d1e59486">ColorGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ColorGroupSwatch.html#d1e60171">ColorGroupSwatch</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ColorSetting.html#d1e276370">ColorSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Column.html#d1e365376">Column</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ComboBox.html#d1e122193">ComboBox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CompositeFont.html#d1e472923">CompositeFont</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CompositeFontEntry.html#d1e473570">CompositeFontEntry</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Condition.html#d1e477648">Condition</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ConditionSet.html#d1e479094">ConditionSet</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ConditionalTextPreference.html#d1e345507">ConditionalTextPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ContentPlacerObject.html#d1e50340">ContentPlacerObject</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ContentTransparencySetting.html#d1e327294">ContentTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ContourOption.html#d1e221146">ContourOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CrossReference.html#d1e104448">CrossReference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CrossReferenceFormat.html#d1e99944">CrossReferenceFormat</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CrossReferenceSource.html#d1e100606">CrossReferenceSource</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="CustomTextVariablePreference.html#d1e319311">CustomTextVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DTD.html#d1e506464">DTD</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DashedStrokeStyle.html#d1e356041">DashedStrokeStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMerge.html#d1e342277">DataMerge</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergeField.html#d1e62394">DataMergeField</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergeImagePlaceholder.html#d1e61855">DataMergeImagePlaceholder</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergeOption.html#d1e342005">DataMergeOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergePreference.html#d1e341609">DataMergePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergeQrcodePlaceholder.html#d1e62890">DataMergeQrcodePlaceholder</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DataMergeTextPlaceholder.html#d1e61275">DataMergeTextPlaceholder</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DateVariablePreference.html#d1e318282">DateVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Dialog.html#d1e485367">Dialog</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DialogColumn.html#d1e488883">DialogColumn</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DialogRow.html#d1e498599">DialogRow</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DictionaryPreference.html#d1e272907">DictionaryPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DirectionalFeatherSetting.html#d1e327773">DirectionalFeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DisplayPerformancePreference.html#d1e336488">DisplayPerformancePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DisplaySetting.html#d1e336726">DisplaySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Document.html#d1e41729">Document</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DocumentPreference.html#d1e257507">DocumentPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DocumentPreset.html#d1e259914">DocumentPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DottedStrokeStyle.html#d1e356708">DottedStrokeStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="DropShadowSetting.html#d1e324784">DropShadowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Dropdown.html#d1e487720">Dropdown</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPS.html#d1e201143">EPS</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPSExportPreference.html#d1e264068">EPSExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPSImportPreference.html#d1e274237">EPSImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPSText.html#d1e227402">EPSText</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPubExportPreference.html#d1e345739">EPubExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPubExportPreviewAppPreference.html#d1e347363">EPubExportPreviewAppPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EPubFixedLayoutExportPreference.html#d1e346904">EPubFixedLayoutExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EnablingGroup.html#d1e492034">EnablingGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Endnote.html#d1e454314">Endnote</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EndnoteOption.html#d1e270337">EndnoteOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EndnoteRange.html#d1e455064">EndnoteRange</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="EndnoteTextFrame.html#d1e455801">EndnoteTextFrame</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ExcelImportPreference.html#d1e335593">ExcelImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ExportForWebPreference.html#d1e315571">ExportForWebPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FeatherSetting.html#d1e325200">FeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FileNameVariablePreference.html#d1e318519">FileNameVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FillTransparencySetting.html#d1e324040">FillTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeBevelAndEmbossSetting.html#d1e332413">FindChangeBevelAndEmbossSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeBlendingSetting.html#d1e329765">FindChangeBlendingSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeContentTransparencySetting.html#d1e329441">FindChangeContentTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeDirectionalFeatherSetting.html#d1e333430">FindChangeDirectionalFeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeDropShadowSetting.html#d1e330085">FindChangeDropShadowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeFeatherSetting.html#d1e330643">FindChangeFeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeFillTransparencySetting.html#d1e329118">FindChangeFillTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeGlyphOption.html#d1e277404">FindChangeGlyphOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeGradientFeatherSetting.html#d1e333869">FindChangeGradientFeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeGrepOption.html#d1e277116">FindChangeGrepOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeInnerGlowSetting.html#d1e331955">FindChangeInnerGlowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeInnerShadowSetting.html#d1e331001">FindChangeInnerShadowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeObjectOption.html#d1e277672">FindChangeObjectOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeOuterGlowSetting.html#d1e331518">FindChangeOuterGlowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeSatinSetting.html#d1e333029">FindChangeSatinSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeStrokeTransparencySetting.html#d1e328795">FindChangeStrokeTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeTextOption.html#d1e276788">FindChangeTextOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeTransliterateOption.html#d1e277939">FindChangeTransliterateOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindChangeTransparencySetting.html#d1e328472">FindChangeTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindGlyphPreference.html#d1e287951">FindGlyphPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindGrepPreference.html#d1e283099">FindGrepPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindObjectPreference.html#d1e288245">FindObjectPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindTextPreference.html#d1e278247">FindTextPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FindTransliteratePreference.html#d1e290856">FindTransliteratePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FlattenerPreference.html#d1e322544">FlattenerPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FlattenerPreset.html#d1e321819">FlattenerPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Font.html#d1e461678">Font</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FontLockingPreference.html#d1e272680">FontLockingPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Footnote.html#d1e468305">Footnote</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FootnoteOption.html#d1e316944">FootnoteOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FormField.html#d1e106503">FormField</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="FrameFittingOption.html#d1e219241">FrameFittingOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GalleyPreference.html#d1e321423">GalleyPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GeneralPreference.html#d1e339281">GeneralPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoAnchorBehavior.html#d1e161255">GotoAnchorBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoFirstPageBehavior.html#d1e150013">GotoFirstPageBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoLastPageBehavior.html#d1e150710">GotoLastPageBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoNextPageBehavior.html#d1e151408">GotoNextPageBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoNextStateBehavior.html#d1e157812">GotoNextStateBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoNextViewBehavior.html#d1e152802">GotoNextViewBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoPageBehavior.html#d1e162003">GotoPageBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoPreviousPageBehavior.html#d1e152105">GotoPreviousPageBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoPreviousStateBehavior.html#d1e158488">GotoPreviousStateBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoPreviousViewBehavior.html#d1e153500">GotoPreviousViewBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoStateBehavior.html#d1e159164">GotoStateBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GotoURLBehavior.html#d1e154197">GotoURLBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GpuPerformancePreference.html#d1e337252">GpuPerformancePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GrabberPreference.html#d1e344079">GrabberPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Gradient.html#d1e55973">Gradient</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GradientFeatherSetting.html#d1e328134">GradientFeatherSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GradientStop.html#d1e56707">GradientStop</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Graphic.html#d1e214908">Graphic</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GraphicLayer.html#d1e265861">GraphicLayer</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GraphicLayerOption.html#d1e265624">GraphicLayerOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GraphicLine.html#d1e185673">GraphicLine</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GridDataInformation.html#d1e319775">GridDataInformation</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GridPreference.html#d1e258127">GridPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GridPrintingPreference.html#d1e321156">GridPrintingPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Group.html#d1e193925">Group</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Guide.html#d1e219581">Guide</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="GuidePreference.html#d1e258553">GuidePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HTMLExportPreference.html#d1e346420">HTMLExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HTMLFXLExportPreference.html#d1e347700">HTMLFXLExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HiddenText.html#d1e478361">HiddenText</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HtmlItem.html#d1e241390">HtmlItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HttpLinkConnectionManagerObject.html#d1e247316">HttpLinkConnectionManagerObject</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Hyperlink.html#d1e94149">Hyperlink</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkExternalPageDestination.html#d1e98539">HyperlinkExternalPageDestination</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkPageDestination.html#d1e97806">HyperlinkPageDestination</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkPageItemSource.html#d1e95788">HyperlinkPageItemSource</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkTextDestination.html#d1e97134">HyperlinkTextDestination</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkTextSource.html#d1e96455">HyperlinkTextSource</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyperlinkURLDestination.html#d1e99277">HyperlinkURLDestination</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="HyphenationException.html#d1e463862">HyphenationException</a>
+                        </p>
+
+                        <p class="p">IDBasedObject</p>
+
+                        <p class="p">
+                           <a class="xref" href="IMEPreference.html#d1e266551">IMEPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="IdleTask.html#d1e34766">IdleTask</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Image.html#d1e197624">Image</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ImageIOPreference.html#d1e264986">ImageIOPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ImagePreference.html#d1e264769">ImagePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ImportedPage.html#d1e230841">ImportedPage</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ImportedPageAttribute.html#d1e274474">ImportedPageAttribute</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="InCopyExportOption.html#d1e312510">InCopyExportOption</a>
+                        </p>
+
+                        <p class="p">Index</p>
+
+                        <p class="p">
+                           <a class="xref" href="IndexOptions.html#d1e103380">IndexOptions</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="IndexSection.html#d1e105877">IndexSection</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="IndexingSortOption.html#d1e474962">IndexingSortOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Ink.html#d1e52794">Ink</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="InnerGlowSetting.html#d1e326209">InnerGlowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="InnerShadowSetting.html#d1e325490">InnerShadowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="InsertionPoint.html#d1e425973">InsertionPoint</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="IntegerCombobox.html#d1e491400">IntegerCombobox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="IntegerEditbox.html#d1e490779">IntegerEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="InteractivePDFExportPreference.html#d1e269671">InteractivePDFExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="JPEGExportPreference.html#d1e341287">JPEGExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="KinsokuTable.html#d1e462447">KinsokuTable</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Language.html#d1e460254">Language</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LanguageWithVendors.html#d1e460919">LanguageWithVendors</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Layer.html#d1e166975">Layer</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LayoutGridDataInformation.html#d1e320159">LayoutGridDataInformation</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LayoutWindow.html#d1e47969">LayoutWindow</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Library.html#d1e244812">Library</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LibraryPanel.html#d1e480134">LibraryPanel</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Line.html#d1e398311">Line</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Link.html#d1e246167">Link</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LinkMetadata.html#d1e247600">LinkMetadata</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LinkedPageItemOption.html#d1e350850">LinkedPageItemOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LinkedStoryOption.html#d1e348266">LinkedStoryOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="LinkingPreference.html#d1e312263">LinkingPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ListBox.html#d1e126090">ListBox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MarginPreference.html#d1e258843">MarginPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MasterSpread.html#d1e172055">MasterSpread</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MatchCharacterStylePreference.html#d1e318766">MatchCharacterStylePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MatchParagraphStylePreference.html#d1e319038">MatchParagraphStylePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MeasurementCombobox.html#d1e496571">MeasurementCombobox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MeasurementEditbox.html#d1e497214">MeasurementEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MediaItem.html#d1e234281">MediaItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Menu.html#d1e481910">Menu</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MenuAction.html#d1e480485">MenuAction</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MenuElement.html#d1e482487">MenuElement</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MenuItem.html#d1e483622">MenuItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MenuSeparator.html#d1e484279">MenuSeparator</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MetadataPreference.html#d1e335911">MetadataPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MixedInk.html#d1e54362">MixedInk</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MixedInkGroup.html#d1e55170">MixedInkGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MojikumiTable.html#d1e463135">MojikumiTable</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MojikumiUiPreference.html#d1e272326">MojikumiUiPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MotionPreset.html#d1e238803">MotionPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Movie.html#d1e141602">Movie</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MovieBehavior.html#d1e154894">MovieBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="MultiStateObject.html#d1e114647">MultiStateObject</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NamedGrid.html#d1e474304">NamedGrid</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NavigationPoint.html#d1e145222">NavigationPoint</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NestedGrepStyle.html#d1e376993">NestedGrepStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NestedStyle.html#d1e453697">NestedStyle</a>
+                        </p>
+
+                        <p class="p">NonIDBasedObject</p>
+
+                        <p class="p">
+                           <a class="xref" href="Note.html#d1e467413">Note</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NotePreference.html#d1e340484">NotePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NumberingList.html#d1e476195">NumberingList</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NumberingRestartPolicy.html#d1e475881">NumberingRestartPolicy</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectExportOption.html#d1e271528">ObjectExportOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyle.html#d1e248009">ObjectStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleContentEffectsCategorySettings.html#d1e343771">ObjectStyleContentEffectsCategorySettings</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleExportTagMap.html#d1e249628">ObjectStyleExportTagMap</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleFillEffectsCategorySettings.html#d1e343463">ObjectStyleFillEffectsCategorySettings</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleGroup.html#d1e476896">ObjectStyleGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleObjectEffectsCategorySettings.html#d1e342847">ObjectStyleObjectEffectsCategorySettings</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ObjectStyleStrokeEffectsCategorySettings.html#d1e343155">ObjectStyleStrokeEffectsCategorySettings</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="OpacityGradientStop.html#d1e60723">OpacityGradientStop</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="OpenFileBehavior.html#d1e157109">OpenFileBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="OuterGlowSetting.html#d1e325885">OuterGlowSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Oval.html#d1e177410">Oval</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDF.html#d1e204620">PDF</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDFAttribute.html#d1e173779">PDFAttribute</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDFComment.html#d1e250213">PDFComment</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDFExportPreference.html#d1e266778">PDFExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDFExportPreset.html#d1e268001">PDFExportPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PDFPlacePreference.html#d1e269423">PDFPlacePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PICT.html#d1e211496">PICT</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PNGExportPreference.html#d1e338357">PNGExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Page.html#d1e169873">Page</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageItem.html#d1e174022">PageItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageItemDefault.html#d1e270761">PageItemDefault</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageNumberVariablePreference.html#d1e317798">PageNumberVariablePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageReference.html#d1e105142">PageReference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PagesPanel.html#d1e479785">PagesPanel</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Panel.html#d1e484848">Panel</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ParaStyleMapping.html#d1e348528">ParaStyleMapping</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Paragraph.html#d1e412134">Paragraph</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ParagraphDestination.html#d1e101898">ParagraphDestination</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ParagraphStyle.html#d1e443726">ParagraphStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ParagraphStyleGroup.html#d1e471336">ParagraphStyleGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PasteboardPreference.html#d1e259213">PasteboardPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Path.html#d1e222165">Path</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PathPoint.html#d1e222781">PathPoint</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PercentCombobox.html#d1e493440">PercentCombobox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PercentEditbox.html#d1e494695">PercentEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PlaceGun.html#d1e25939">PlaceGun</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Polygon.html#d1e189767">Polygon</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PolygonPreference.html#d1e273149">PolygonPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Preference.html#d1e275244">Preference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightBookOption.html#d1e338064">PreflightBookOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightOption.html#d1e337751">PreflightOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightProcess.html#d1e354077">PreflightProcess</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightProfile.html#d1e353347">PreflightProfile</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightProfileRule.html#d1e354772">PreflightProfileRule</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightRule.html#d1e351288">PreflightRule</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PreflightRuleInstance.html#d1e352671">PreflightRuleInstance</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PrintBookletOption.html#d1e262363">PrintBookletOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PrintBookletPrintPreference.html#d1e262781">PrintBookletPrintPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PrintFormBehavior.html#d1e163365">PrintFormBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PrintPreference.html#d1e260959">PrintPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PrinterPreset.html#d1e312763">PrinterPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PublishExportPreference.html#d1e347927">PublishExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RadioButton.html#d1e129998">RadioButton</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RadiobuttonControl.html#d1e490214">RadiobuttonControl</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RadiobuttonGroup.html#d1e489623">RadiobuttonGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RealCombobox.html#d1e495938">RealCombobox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RealEditbox.html#d1e494074">RealEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Rectangle.html#d1e181541">Rectangle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Reply.html#d1e250984">Reply</a>
+                        </p>
+
+                        <p class="p">RootObject</p>
+
+                        <p class="p">
+                           <a class="xref" href="Row.html#d1e367780">Row</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="RuleDataObject.html#d1e351850">RuleDataObject</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SatinSetting.html#d1e326965">SatinSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ScriptArg.html#d1e35425">ScriptArg</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ScriptMenuAction.html#d1e481165">ScriptMenuAction</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ScriptPreference.html#d1e276072">ScriptPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Section.html#d1e221407">Section</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ShowHideFieldsBehavior.html#d1e155612">ShowHideFieldsBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SignatureField.html#d1e137767">SignatureField</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SmartGuidePreference.html#d1e273958">SmartGuidePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Snippet.html#d1e237618">Snippet</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Sound.html#d1e145803">Sound</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SoundBehavior.html#d1e160548">SoundBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SpellPreference.html#d1e273384">SpellPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SplineItem.html#d1e223394">SplineItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Spread.html#d1e167986">Spread</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="State.html#d1e113815">State</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StaticText.html#d1e487140">StaticText</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Story.html#d1e437428">Story</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StoryGridDataInformation.html#d1e320461">StoryGridDataInformation</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StoryPreference.html#d1e251619">StoryPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StoryWindow.html#d1e48897">StoryWindow</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StripedStrokeStyle.html#d1e357363">StripedStrokeStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StrokeFillProxySetting.html#d1e274701">StrokeFillProxySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StrokeStyle.html#d1e355445">StrokeStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StrokeTransparencySetting.html#d1e323562">StrokeTransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="StyleExportTagMap.html#d1e470746">StyleExportTagMap</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Submenu.html#d1e482975">Submenu</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="SubmitFormBehavior.html#d1e164052">SubmitFormBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Swatch.html#d1e57260">Swatch</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TOCStyle.html#d1e358003">TOCStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TOCStyleEntry.html#d1e358758">TOCStyleEntry</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TabStop.html#d1e453085">TabStop</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Table.html#d1e362284">Table</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TableStyle.html#d1e370184">TableStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TableStyleGroup.html#d1e372471">TableStyleGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TableStyleMapping.html#d1e350269">TableStyleMapping</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TaggedPDFPreference.html#d1e270115">TaggedPDFPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TaggedTextExportPreference.html#d1e335129">TaggedTextExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TaggedTextImportPreference.html#d1e335356">TaggedTextImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Text.html#d1e377580">Text</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextBox.html#d1e133862">TextBox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextColumn.html#d1e405223">TextColumn</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextDefault.html#d1e253023">TextDefault</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextEditbox.html#d1e486570">TextEditbox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextEditingPreference.html#d1e272068">TextEditingPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextExportPreference.html#d1e334532">TextExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextFrame.html#d1e432938">TextFrame</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextFramePreference.html#d1e251886">TextFramePreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextImportPreference.html#d1e334244">TextImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextPath.html#d1e466216">TextPath</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextPreference.html#d1e252454">TextPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextStyleRange.html#d1e419061">TextStyleRange</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextVariable.html#d1e469283">TextVariable</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextVariableInstance.html#d1e469921">TextVariableInstance</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TextWrapPreference.html#d1e220665">TextWrapPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TimingGroup.html#d1e165673">TimingGroup</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TimingList.html#d1e165138">TimingList</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TimingSetting.html#d1e164749">TimingSetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TimingTarget.html#d1e166319">TimingTarget</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Tint.html#d1e58700">Tint</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ToolBox.html#d1e264504">ToolBox</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Topic.html#d1e103820">Topic</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TrackChangesPreference.html#d1e340763">TrackChangesPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TransformAttributeOption.html#d1e238488">TransformAttributeOption</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TransformPreference.html#d1e340216">TransformPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TransformationMatrix.html#d1e218321">TransformationMatrix</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TransparencyPreference.html#d1e322833">TransparencyPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TransparencySetting.html#d1e323084">TransparencySetting</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TrapPreset.html#d1e53522">TrapPreset</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="TypeContextualUiPreference.html#d1e344297">TypeContextualUiPreference</a>
+                        </p>
+
+                        <p class="p">UIDBasedObject</p>
+
+                        <p class="p">
+                           <a class="xref" href="UserDictionary.html#d1e464460">UserDictionary</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ValidationError.html#d1e504045">ValidationError</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ViewPreference.html#d1e259524">ViewPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="ViewZoomBehavior.html#d1e159851">ViewZoomBehavior</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="WMF.html#d1e208084">WMF</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="WatermarkPreference.html#d1e338891">WatermarkPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Widget.html#d1e486029">Widget</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Window.html#d1e47205">Window</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Word.html#d1e391400">Word</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="WordRTFImportPreference.html#d1e334760">WordRTFImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLAttribute.html#d1e501453">XMLAttribute</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLComment.html#d1e504551">XMLComment</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLElement.html#d1e499324">XMLElement</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLExportMap.html#d1e503403">XMLExportMap</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLExportPreference.html#d1e314803">XMLExportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLImportMap.html#d1e502790">XMLImportMap</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLImportPreference.html#d1e314442">XMLImportPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLInstruction.html#d1e505223">XMLInstruction</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLItem.html#d1e505914">XMLItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLPreference.html#d1e315220">XMLPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLRuleMatchData.html#d1e513813">XMLRuleMatchData</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLRuleProcessor.html#d1e513069">XMLRuleProcessor</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLTag.html#d1e502076">XMLTag</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLViewPreference.html#d1e337479">XMLViewPreference</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XmlStory.html#d1e507053">XmlStory</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="NestedLineStyle.html#d1e376396">NestedLineStyle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">The parent of the EventListener (a Object, UIDBasedObject, CellStyleGroup, CellStyle, TableStyleGroup, Article, ConditionSet, HiddenText, Condition, MotionPreset, AssignedStory, Assignment, ObjectStyleGroup, ObjectStyle, NumberingList, Snippet, Dialog, ColorGroup, Swatch, Color, Tint, Gradient, MixedInkGroup, MixedInk, Behavior, SubmitFormBehavior, PrintFormBehavior, ClearFormBehavior, GotoPageBehavior, GotoAnchorBehavior, SoundBehavior, ViewZoomBehavior, GotoStateBehavior, GotoPreviousStateBehavior, GotoNextStateBehavior, OpenFileBehavior, AnimationBehavior, ShowHideFieldsBehavior, MovieBehavior, GotoURLBehavior, GotoPreviousViewBehavior, GotoNextViewBehavior, GotoPreviousPageBehavior, GotoNextPageBehavior, GotoLastPageBehavior, GotoFirstPageBehavior, PreflightProfileRule, PreflightRuleInstance, PreflightProfile, CrossReferenceFormat, HyperlinkURLDestination, HyperlinkExternalPageDestination, HyperlinkPageDestination, HyperlinkTextDestination, ParagraphDestination, HyperlinkTextSource, CrossReferenceSource, HyperlinkPageItemSource, Bookmark, Hyperlink, IndexSection, PageReference, CrossReference, Index, TOCStyle, FlattenerPreset, BookContent, MenuAction, ScriptMenuAction, NamedGrid, CompositeFontEntry, CompositeFont, CharacterStyleGroup, ParagraphStyleGroup, TextVariableInstance, Footnote, XMLRuleProcessor, XMLTag, Note, TableStyle, TextPath, Asset, Link, Section, MojikumiTable, KinsokuTable, Guide, LanguageWithVendors, Language, PageItem, HtmlItem, FormField, SignatureField, TextBox, RadioButton, ListBox, ComboBox, CheckBox, MultiStateObject, Button, MediaItem, Sound, Movie, EPSText, SplineItem, Polygon, GraphicLine, Rectangle, Oval, Graphic, ImportedPage, PICT, WMF, PDF, EPS, Image, Group, TextFrame, EndnoteTextFrame, EndnoteRange, Endnote, Reply, PDFComment, MasterSpread, TrapPreset, Ink, DocumentPreset, Page, Spread, Layer, CharacterStyle, ParagraphStyle, Story, XmlStory, IDBasedObject, ArticleChild, ArticleMember, DialogRow, DialogColumn, Widget, BorderPanel, MeasurementEditbox, MeasurementCombobox, RealCombobox, AngleEditbox, PercentEditbox, RealEditbox, PercentCombobox, AngleCombobox, EnablingGroup, IntegerCombobox, IntegerEditbox, RadiobuttonControl, RadiobuttonGroup, CheckboxControl, Dropdown, StaticText, TextEditbox, ColorGroupSwatch, BackgroundTask, State, RuleDataObject, XMLItem, DTD, XMLInstruction, XMLComment, XMLElement, Table, Cell, IdleTask, StrokeStyle, StripedStrokeStyle, DottedStrokeStyle, DashedStrokeStyle, GraphicLayer, NonIDBasedObject, TableStyleMapping, CharStyleMapping, CellStyleMapping, ParaStyleMapping, TimingTarget, TimingGroup, TimingList, OpacityGradientStop, ObjectStyleExportTagMap, DataMergeQrcodePlaceholder, DataMergeField, DataMergeImagePlaceholder, DataMergeTextPlaceholder, Panel, LibraryPanel, PagesPanel, Window, StoryWindow, LayoutWindow, NavigationPoint, PreflightProcess, PreflightRule, BuildingBlock, DisplaySetting, IndexingSortOption, Topic, TOCStyleEntry, MenuElement, MenuSeparator, MenuItem, Submenu, Menu, StyleExportTagMap, TextVariable, XMLRuleMatchData, ValidationError, XMLExportMap, XMLImportMap, XMLAttribute, PrinterPreset, Row, Column, Change, HttpLinkConnectionManagerObject, RootObject, Document, Application, Book, Library, Preference, ContentPlacerObject, LinkedPageItemOption, LinkedStoryOption, PublishExportPreference, HTMLFXLExportPreference, EPubExportPreviewAppPreference, EPubFixedLayoutExportPreference, HTMLExportPreference, EPubExportPreference, ConditionalTextPreference, TimingSetting, AnimationSetting, TransformAttributeOption, AlignDistributePreference, TypeContextualUiPreference, GrabberPreference, ObjectStyleContentEffectsCategorySettings, ObjectStyleFillEffectsCategorySettings, ObjectStyleStrokeEffectsCategorySettings, ObjectStyleObjectEffectsCategorySettings, ChapterNumberPreference, NumberingRestartPolicy, Bullet, DataMerge, DataMergeOption, DataMergePreference, JPEGExportPreference, TrackChangesPreference, NotePreference, TransformPreference, ClipboardPreference, GeneralPreference, WatermarkPreference, ButtonPreference, PNGExportPreference, PreflightBookOption, PreflightOption, XMLViewPreference, GpuPerformancePreference, DisplayPerformancePreference, IndexOptions, LinkMetadata, MetadataPreference, ExcelImportPreference, TaggedTextImportPreference, TaggedTextExportPreference, WordRTFImportPreference, TextExportPreference, TextImportPreference, FindChangeContentTransparencySetting, FindChangeFillTransparencySetting, FindChangeStrokeTransparencySetting, FindChangeTransparencySetting, GradientFeatherSetting, FindChangeGradientFeatherSetting, DirectionalFeatherSetting, FindChangeDirectionalFeatherSetting, ContentTransparencySetting, SatinSetting, FindChangeSatinSetting, BevelAndEmbossSetting, FindChangeBevelAndEmbossSetting, InnerGlowSetting, FindChangeInnerGlowSetting, OuterGlowSetting, FindChangeOuterGlowSetting, InnerShadowSetting, FindChangeInnerShadowSetting, FeatherSetting, FindChangeFeatherSetting, DropShadowSetting, FindChangeDropShadowSetting, BlendingSetting, FindChangeBlendingSetting, FillTransparencySetting, StrokeTransparencySetting, TransparencySetting, TransparencyPreference, FlattenerPreference, GalleyPreference, GridPrintingPreference, CjkGridPreference, StoryGridDataInformation, LayoutGridDataInformation, GridDataInformation, CaptionMetadataVariablePreference, CustomTextVariablePreference, MatchParagraphStylePreference, MatchCharacterStylePreference, FileNameVariablePreference, DateVariablePreference, ChapterNumberVariablePreference, PageNumberVariablePreference, FootnoteOption, BaselineFrameGridOption, AnchoredObjectSetting, AnchoredObjectDefault, ExportForWebPreference, XMLPreference, XMLExportPreference, XMLImportPreference, InCopyExportOption, LinkingPreference, ChangeTransliteratePreference, ChangeObjectPreference, ChangeGlyphPreference, ChangeGrepPreference, ChangeTextPreference, FindTransliteratePreference, FindObjectPreference, FindGlyphPreference, FindGrepPreference, FindTextPreference, FindChangeTransliterateOption, FindChangeObjectOption, FindChangeGlyphOption, FindChangeGrepOption, FindChangeTextOption, ColorSetting, ScriptArg, ScriptPreference, PlaceGun, AdjustLayoutPreference, StrokeFillProxySetting, ImportedPageAttribute, EPSImportPreference, SmartGuidePreference, AutoCorrectPreference, SpellPreference, PolygonPreference, DictionaryPreference, FontLockingPreference, MojikumiUiPreference, ContourOption, TextWrapPreference, TextEditingPreference, FrameFittingOption, ObjectExportOption, PageItemDefault, EndnoteOption, TaggedPDFPreference, InteractivePDFExportPreference, PDFAttribute, PDFPlacePreference, PDFExportPreference, IMEPreference, GraphicLayerOption, ClippingPathSettings, ImageIOPreference, ImagePreference, ToolBox, EPSExportPreference, PrintBookletPrintPreference, PrintBookletOption, PrintPreference, ViewPreference, PasteboardPreference, MarginPreference, GuidePreference, GridPreference, DocumentPreference, TextDefault, TextPreference, TextFramePreference, StoryPreference, PathPoint, Path, GradientStop, AutoCorrectTable, UserDictionary, HyphenationException, Font, TransformationMatrix, PDFExportPreset, NestedStyle, TabStop, Text, InsertionPoint, TextStyleRange, Paragraph, TextColumn, Line, Word, Character, NestedGrepStyle or NestedLineStyle).</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e121 ">
+                        <p class="p clip_button">properties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e127 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e133 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e139 ">
+                        <p class="p description">A property that allows setting of several properties at the same time.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section" id="d1e26498__iMethods"><h2 class="title sectiontitle">Method Listing</h2>
+         
+         <p class="p methodName" id="d1e26498__d1e28731">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">extractLabel</strong> (key:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Gets the label value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3398">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3404">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3410">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3398 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3404 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3410 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e26498__d1e28754">
+            <a class="xref" href="EventListener.html#d1e26498">EventListener</a>
+            <strong class="ph b clip_button">getElements</strong> ()</p>
+
+         <p class="p description">Resolves the object specifier, creating an array of object references.</p>
+
+         <p class="p methodName" id="d1e26498__d1e28766">undefined <strong class="ph b clip_button">insertLabel</strong> (key:<em class="ph i">String</em>, value:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Sets the label to the value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3491">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3497">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d851174e3503">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3491 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3497 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3503 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3491 ">
+                        <p class="p">value</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3497 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d851174e3503 ">
+                        <p class="p description">The value.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e26498__d1e28794">undefined <strong class="ph b clip_button">remove</strong> ()</p>
+
+         <p class="p description">Deletes the EventListener.</p>
+
+         <p class="p methodName" id="d1e26498__d1e28799">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSource</strong> ()</p>
+
+         <p class="p description">Generates a string which, if executed, will return the EventListener.</p>
+
+         <p class="p methodName" id="d1e26498__d1e28810">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSpecifier</strong> ()</p>
+
+         <p class="p description">Retrieves the object specifier.</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Object of</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="MutationEvent.html#d1e32370">MutationEvent</a>.parent</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Return</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="Assignment.html#d1e24130">Assignment</a>.<a class="xref" href="Assignment.html#d1e24130__d1e24354">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AssignedStory.html#d1e24998">AssignedStory</a>.<a class="xref" href="AssignedStory.html#d1e24998__d1e25149">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PlaceGun.html#d1e25939">PlaceGun</a>.<a class="xref" href="PlaceGun.html#d1e25939__d1e26281">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IdleTask.html#d1e34766">IdleTask</a>.<a class="xref" href="IdleTask.html#d1e34766__d1e34893">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ScriptArg.html#d1e35425">ScriptArg</a>.<a class="xref" href="ScriptArg.html#d1e35425__d1e35487">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Application.html#d1e35773">Application</a>.<a class="xref" href="Application.html#d1e35773__d1e38207">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BackgroundTask.html#d1e41090">BackgroundTask</a>.<a class="xref" href="BackgroundTask.html#d1e41090__d1e41237">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Document.html#d1e41729">Document</a>.<a class="xref" href="Document.html#d1e41729__d1e44116">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Window.html#d1e47205">Window</a>.<a class="xref" href="Window.html#d1e47205__d1e47438">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LayoutWindow.html#d1e47969">LayoutWindow</a>.<a class="xref" href="LayoutWindow.html#d1e47969__d1e48369">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StoryWindow.html#d1e48897">StoryWindow</a>.<a class="xref" href="StoryWindow.html#d1e48897__d1e49134">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ContentPlacerObject.html#d1e50340">ContentPlacerObject</a>.<a class="xref" href="ContentPlacerObject.html#d1e50340__d1e50413">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Book.html#d1e50627">Book</a>.<a class="xref" href="Book.html#d1e50627__d1e51032">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BookContent.html#d1e51985">BookContent</a>.<a class="xref" href="BookContent.html#d1e51985__d1e52146">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Ink.html#d1e52794">Ink</a>.<a class="xref" href="Ink.html#d1e52794__d1e53017">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TrapPreset.html#d1e53522">TrapPreset</a>.<a class="xref" href="TrapPreset.html#d1e53522__d1e53807">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MixedInk.html#d1e54362">MixedInk</a>.<a class="xref" href="MixedInk.html#d1e54362__d1e54535">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MixedInkGroup.html#d1e55170">MixedInkGroup</a>.<a class="xref" href="MixedInkGroup.html#d1e55170__d1e55311">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Gradient.html#d1e55973">Gradient</a>.<a class="xref" href="Gradient.html#d1e55973__d1e56112">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GradientStop.html#d1e56707">GradientStop</a>.<a class="xref" href="GradientStop.html#d1e56707__d1e56825">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Swatch.html#d1e57260">Swatch</a>.<a class="xref" href="Swatch.html#d1e57260__d1e57375">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Color.html#d1e57948">Color</a>.<a class="xref" href="Color.html#d1e57948__d1e58105">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Tint.html#d1e58700">Tint</a>.<a class="xref" href="Tint.html#d1e58700__d1e58881">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ColorGroup.html#d1e59486">ColorGroup</a>.<a class="xref" href="ColorGroup.html#d1e59486__d1e59601">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ColorGroupSwatch.html#d1e60171">ColorGroupSwatch</a>.<a class="xref" href="ColorGroupSwatch.html#d1e60171__d1e60261">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="OpacityGradientStop.html#d1e60723">OpacityGradientStop</a>.<a class="xref" href="OpacityGradientStop.html#d1e60723__d1e60840">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergeTextPlaceholder.html#d1e61275">DataMergeTextPlaceholder</a>.<a class="xref" href="DataMergeTextPlaceholder.html#d1e61275__d1e61385">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergeImagePlaceholder.html#d1e61855">DataMergeImagePlaceholder</a>.<a class="xref" href="DataMergeImagePlaceholder.html#d1e61855__d1e61945">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergeField.html#d1e62394">DataMergeField</a>.<a class="xref" href="DataMergeField.html#d1e62394__d1e62484">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergeQrcodePlaceholder.html#d1e62890">DataMergeQrcodePlaceholder</a>.<a class="xref" href="DataMergeQrcodePlaceholder.html#d1e62890__d1e62980">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Hyperlink.html#d1e94149">Hyperlink</a>.<a class="xref" href="Hyperlink.html#d1e94149__d1e94383">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Bookmark.html#d1e95013">Bookmark</a>.<a class="xref" href="Bookmark.html#d1e95013__d1e95170">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkPageItemSource.html#d1e95788">HyperlinkPageItemSource</a>.<a class="xref" href="HyperlinkPageItemSource.html#d1e95788__d1e95908">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkTextSource.html#d1e96455">HyperlinkTextSource</a>.<a class="xref" href="HyperlinkTextSource.html#d1e96455__d1e96586">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkTextDestination.html#d1e97134">HyperlinkTextDestination</a>.<a class="xref" href="HyperlinkTextDestination.html#d1e97134__d1e97259">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkPageDestination.html#d1e97806">HyperlinkPageDestination</a>.<a class="xref" href="HyperlinkPageDestination.html#d1e97806__d1e97992">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkExternalPageDestination.html#d1e98539">HyperlinkExternalPageDestination</a>.<a class="xref" href="HyperlinkExternalPageDestination.html#d1e98539__d1e98729">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyperlinkURLDestination.html#d1e99277">HyperlinkURLDestination</a>.<a class="xref" href="HyperlinkURLDestination.html#d1e99277__d1e99397">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CrossReferenceFormat.html#d1e99944">CrossReferenceFormat</a>.<a class="xref" href="CrossReferenceFormat.html#d1e99944__d1e100064">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CrossReferenceSource.html#d1e100606">CrossReferenceSource</a>.<a class="xref" href="CrossReferenceSource.html#d1e100606__d1e100750">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BuildingBlock.html#d1e101313">BuildingBlock</a>.<a class="xref" href="BuildingBlock.html#d1e101313__d1e101433">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ParagraphDestination.html#d1e101898">ParagraphDestination</a>.<a class="xref" href="ParagraphDestination.html#d1e101898__d1e102026">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Index_.html#d1e102573">Index</a>.<a class="xref" href="Index_.html#d1e102573__d1e102706">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IndexOptions.html#d1e103380">IndexOptions</a>.<a class="xref" href="IndexOptions.html#d1e103380__d1e103676">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Topic.html#d1e103820">Topic</a>.<a class="xref" href="Topic.html#d1e103820__d1e103950">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CrossReference.html#d1e104448">CrossReference</a>.<a class="xref" href="CrossReference.html#d1e104448__d1e104579">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageReference.html#d1e105142">PageReference</a>.<a class="xref" href="PageReference.html#d1e105142__d1e105293">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IndexSection.html#d1e105877">IndexSection</a>.<a class="xref" href="IndexSection.html#d1e105877__d1e105999">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FormField.html#d1e106503">FormField</a>.<a class="xref" href="FormField.html#d1e106503__d1e107676">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Button.html#d1e109920">Button</a>.<a class="xref" href="Button.html#d1e109920__d1e111520">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="State.html#d1e113815">State</a>.<a class="xref" href="State.html#d1e113815__d1e114123">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MultiStateObject.html#d1e114647">MultiStateObject</a>.<a class="xref" href="MultiStateObject.html#d1e114647__d1e116013">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CheckBox.html#d1e118329">CheckBox</a>.<a class="xref" href="CheckBox.html#d1e118329__d1e119898">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ComboBox.html#d1e122193">ComboBox</a>.<a class="xref" href="ComboBox.html#d1e122193__d1e123795">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ListBox.html#d1e126090">ListBox</a>.<a class="xref" href="ListBox.html#d1e126090__d1e127702">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RadioButton.html#d1e129998">RadioButton</a>.<a class="xref" href="RadioButton.html#d1e129998__d1e131567">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextBox.html#d1e133862">TextBox</a>.<a class="xref" href="TextBox.html#d1e133862__d1e135472">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SignatureField.html#d1e137767">SignatureField</a>.<a class="xref" href="SignatureField.html#d1e137767__d1e139306">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Movie.html#d1e141602">Movie</a>.<a class="xref" href="Movie.html#d1e141602__d1e142934">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NavigationPoint.html#d1e145222">NavigationPoint</a>.<a class="xref" href="NavigationPoint.html#d1e145222__d1e145322">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Sound.html#d1e145803">Sound</a>.<a class="xref" href="Sound.html#d1e145803__d1e147074">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Behavior.html#d1e149353">Behavior</a>.<a class="xref" href="Behavior.html#d1e149353__d1e149504">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoFirstPageBehavior.html#d1e150013">GotoFirstPageBehavior</a>.<a class="xref" href="GotoFirstPageBehavior.html#d1e150013__d1e150178">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoLastPageBehavior.html#d1e150710">GotoLastPageBehavior</a>.<a class="xref" href="GotoLastPageBehavior.html#d1e150710__d1e150875">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextPageBehavior.html#d1e151408">GotoNextPageBehavior</a>.<a class="xref" href="GotoNextPageBehavior.html#d1e151408__d1e151573">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoPreviousPageBehavior.html#d1e152105">GotoPreviousPageBehavior</a>.<a class="xref" href="GotoPreviousPageBehavior.html#d1e152105__d1e152270">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextViewBehavior.html#d1e152802">GotoNextViewBehavior</a>.<a class="xref" href="GotoNextViewBehavior.html#d1e152802__d1e152967">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoPreviousViewBehavior.html#d1e153500">GotoPreviousViewBehavior</a>.<a class="xref" href="GotoPreviousViewBehavior.html#d1e153500__d1e153665">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoURLBehavior.html#d1e154197">GotoURLBehavior</a>.<a class="xref" href="GotoURLBehavior.html#d1e154197__d1e154362">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MovieBehavior.html#d1e154894">MovieBehavior</a>.<a class="xref" href="MovieBehavior.html#d1e154894__d1e155079">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ShowHideFieldsBehavior.html#d1e155612">ShowHideFieldsBehavior</a>.<a class="xref" href="ShowHideFieldsBehavior.html#d1e155612__d1e155891">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AnimationBehavior.html#d1e156423">AnimationBehavior</a>.<a class="xref" href="AnimationBehavior.html#d1e156423__d1e156577">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="OpenFileBehavior.html#d1e157109">OpenFileBehavior</a>.<a class="xref" href="OpenFileBehavior.html#d1e157109__d1e157279">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoNextStateBehavior.html#d1e157812">GotoNextStateBehavior</a>.<a class="xref" href="GotoNextStateBehavior.html#d1e157812__d1e157956">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoPreviousStateBehavior.html#d1e158488">GotoPreviousStateBehavior</a>.<a class="xref" href="GotoPreviousStateBehavior.html#d1e158488__d1e158632">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoStateBehavior.html#d1e159164">GotoStateBehavior</a>.<a class="xref" href="GotoStateBehavior.html#d1e159164__d1e159318">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ViewZoomBehavior.html#d1e159851">ViewZoomBehavior</a>.<a class="xref" href="ViewZoomBehavior.html#d1e159851__d1e160016">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SoundBehavior.html#d1e160548">SoundBehavior</a>.<a class="xref" href="SoundBehavior.html#d1e160548__d1e160723">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoAnchorBehavior.html#d1e161255">GotoAnchorBehavior</a>.<a class="xref" href="GotoAnchorBehavior.html#d1e161255__d1e161470">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GotoPageBehavior.html#d1e162003">GotoPageBehavior</a>.<a class="xref" href="GotoPageBehavior.html#d1e162003__d1e162147">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ClearFormBehavior.html#d1e162679">ClearFormBehavior</a>.<a class="xref" href="ClearFormBehavior.html#d1e162679__d1e162833">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PrintFormBehavior.html#d1e163365">PrintFormBehavior</a>.<a class="xref" href="PrintFormBehavior.html#d1e163365__d1e163519">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SubmitFormBehavior.html#d1e164052">SubmitFormBehavior</a>.<a class="xref" href="SubmitFormBehavior.html#d1e164052__d1e164217">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TimingSetting.html#d1e164749">TimingSetting</a>.<a class="xref" href="TimingSetting.html#d1e164749__d1e164994">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TimingList.html#d1e165138">TimingList</a>.<a class="xref" href="TimingList.html#d1e165138__d1e165228">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TimingGroup.html#d1e165673">TimingGroup</a>.<a class="xref" href="TimingGroup.html#d1e165673__d1e165787">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TimingTarget.html#d1e166319">TimingTarget</a>.<a class="xref" href="TimingTarget.html#d1e166319__d1e166444">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Layer.html#d1e166975">Layer</a>.<a class="xref" href="Layer.html#d1e166975__d1e167386">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Spread.html#d1e167986">Spread</a>.<a class="xref" href="Spread.html#d1e167986__d1e168441">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Page.html#d1e169873">Page</a>.<a class="xref" href="Page.html#d1e169873__d1e170498">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MasterSpread.html#d1e172055">MasterSpread</a>.<a class="xref" href="MasterSpread.html#d1e172055__d1e172511">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDFAttribute.html#d1e173779">PDFAttribute</a>.<a class="xref" href="PDFAttribute.html#d1e173779__d1e173877">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageItem.html#d1e174022">PageItem</a>.<a class="xref" href="PageItem.html#d1e174022__d1e175206">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Oval.html#d1e177410">Oval</a>.<a class="xref" href="Oval.html#d1e177410__d1e178980">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Rectangle.html#d1e181541">Rectangle</a>.<a class="xref" href="Rectangle.html#d1e181541__d1e183111">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLine.html#d1e185673">GraphicLine</a>.<a class="xref" href="GraphicLine.html#d1e185673__d1e187212">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Polygon.html#d1e189767">Polygon</a>.<a class="xref" href="Polygon.html#d1e189767__d1e191337">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Group.html#d1e193925">Group</a>.<a class="xref" href="Group.html#d1e193925__d1e195316">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Image.html#d1e197624">Image</a>.<a class="xref" href="Image.html#d1e197624__d1e198914">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPS.html#d1e201143">EPS</a>.<a class="xref" href="EPS.html#d1e201143__d1e202391">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDF.html#d1e204620">PDF</a>.<a class="xref" href="PDF.html#d1e204620__d1e205854">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="WMF.html#d1e208084">WMF</a>.<a class="xref" href="WMF.html#d1e208084__d1e209267">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PICT.html#d1e211496">PICT</a>.<a class="xref" href="PICT.html#d1e211496__d1e212679">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Graphic.html#d1e214908">Graphic</a>.<a class="xref" href="Graphic.html#d1e214908__d1e216091">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e218321">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e218321__d1e218493">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FrameFittingOption.html#d1e219241">FrameFittingOption</a>.<a class="xref" href="FrameFittingOption.html#d1e219241__d1e219437">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Guide.html#d1e219581">Guide</a>.<a class="xref" href="Guide.html#d1e219581__d1e219895">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextWrapPreference.html#d1e220665">TextWrapPreference</a>.<a class="xref" href="TextWrapPreference.html#d1e220665__d1e221001">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ContourOption.html#d1e221146">ContourOption</a>.<a class="xref" href="ContourOption.html#d1e221146__d1e221263">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Section.html#d1e221407">Section</a>.<a class="xref" href="Section.html#d1e221407__d1e221623">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Path.html#d1e222165">Path</a>.<a class="xref" href="Path.html#d1e222165__d1e222341">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PathPoint.html#d1e222781">PathPoint</a>.<a class="xref" href="PathPoint.html#d1e222781__d1e222930">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SplineItem.html#d1e223394">SplineItem</a>.<a class="xref" href="SplineItem.html#d1e223394__d1e224933">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPSText.html#d1e227402">EPSText</a>.<a class="xref" href="EPSText.html#d1e227402__d1e228590">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImportedPage.html#d1e230841">ImportedPage</a>.<a class="xref" href="ImportedPage.html#d1e230841__d1e232028">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MediaItem.html#d1e234281">MediaItem</a>.<a class="xref" href="MediaItem.html#d1e234281__d1e235414">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Snippet.html#d1e237618">Snippet</a>.<a class="xref" href="Snippet.html#d1e237618__d1e237979">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformAttributeOption.html#d1e238488">TransformAttributeOption</a>.<a class="xref" href="TransformAttributeOption.html#d1e238488__d1e238658">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MotionPreset.html#d1e238803">MotionPreset</a>.<a class="xref" href="MotionPreset.html#d1e238803__d1e238918">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Article.html#d1e239491">Article</a>.<a class="xref" href="Article.html#d1e239491__d1e239616">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ArticleMember.html#d1e240223">ArticleMember</a>.<a class="xref" href="ArticleMember.html#d1e240223__d1e240313">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ArticleChild.html#d1e240837">ArticleChild</a>.<a class="xref" href="ArticleChild.html#d1e240837__d1e240927">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HtmlItem.html#d1e241390">HtmlItem</a>.<a class="xref" href="HtmlItem.html#d1e241390__d1e242522">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Library.html#d1e244812">Library</a>.<a class="xref" href="Library.html#d1e244812__d1e244932">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Asset.html#d1e245472">Asset</a>.<a class="xref" href="Asset.html#d1e245472__d1e245603">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Link.html#d1e246167">Link</a>.<a class="xref" href="Link.html#d1e246167__d1e246581">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HttpLinkConnectionManagerObject.html#d1e247316">HttpLinkConnectionManagerObject</a>.<a class="xref" href="HttpLinkConnectionManagerObject.html#d1e247316__d1e247386">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LinkMetadata.html#d1e247600">LinkMetadata</a>.<a class="xref" href="LinkMetadata.html#d1e247600__d1e247797">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyle.html#d1e248009">ObjectStyle</a>.<a class="xref" href="ObjectStyle.html#d1e248009__d1e248952">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleExportTagMap.html#d1e249628">ObjectStyleExportTagMap</a>.<a class="xref" href="ObjectStyleExportTagMap.html#d1e249628__d1e249738">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDFComment.html#d1e250213">PDFComment</a>.<a class="xref" href="PDFComment.html#d1e250213__d1e250446">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Reply.html#d1e250984">Reply</a>.<a class="xref" href="Reply.html#d1e250984__d1e251115">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StoryPreference.html#d1e251619">StoryPreference</a>.<a class="xref" href="StoryPreference.html#d1e251619__d1e251742">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextFramePreference.html#d1e251886">TextFramePreference</a>.<a class="xref" href="TextFramePreference.html#d1e251886__d1e252310">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextPreference.html#d1e252454">TextPreference</a>.<a class="xref" href="TextPreference.html#d1e252454__d1e252879">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextDefault.html#d1e253023">TextDefault</a>.<a class="xref" href="TextDefault.html#d1e253023__d1e257362">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DocumentPreference.html#d1e257507">DocumentPreference</a>.<a class="xref" href="DocumentPreference.html#d1e257507__d1e257983">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GridPreference.html#d1e258127">GridPreference</a>.<a class="xref" href="GridPreference.html#d1e258127__d1e258409">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GuidePreference.html#d1e258553">GuidePreference</a>.<a class="xref" href="GuidePreference.html#d1e258553__d1e258699">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MarginPreference.html#d1e258843">MarginPreference</a>.<a class="xref" href="MarginPreference.html#d1e258843__d1e259069">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PasteboardPreference.html#d1e259213">PasteboardPreference</a>.<a class="xref" href="PasteboardPreference.html#d1e259213__d1e259380">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ViewPreference.html#d1e259524">ViewPreference</a>.<a class="xref" href="ViewPreference.html#d1e259524__d1e259769">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DocumentPreset.html#d1e259914">DocumentPreset</a>.<a class="xref" href="DocumentPreset.html#d1e259914__d1e260417">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PrintPreference.html#d1e260959">PrintPreference</a>.<a class="xref" href="PrintPreference.html#d1e260959__d1e262219">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PrintBookletOption.html#d1e262363">PrintBookletOption</a>.<a class="xref" href="PrintBookletOption.html#d1e262363__d1e262637">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PrintBookletPrintPreference.html#d1e262781">PrintBookletPrintPreference</a>.<a class="xref" href="PrintBookletPrintPreference.html#d1e262781__d1e263924">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPSExportPreference.html#d1e264068">EPSExportPreference</a>.<a class="xref" href="EPSExportPreference.html#d1e264068__d1e264359">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ToolBox.html#d1e264504">ToolBox</a>.<a class="xref" href="ToolBox.html#d1e264504__d1e264625">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImagePreference.html#d1e264769">ImagePreference</a>.<a class="xref" href="ImagePreference.html#d1e264769__d1e264842">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImageIOPreference.html#d1e264986">ImageIOPreference</a>.<a class="xref" href="ImageIOPreference.html#d1e264986__d1e265094">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ClippingPathSettings.html#d1e265238">ClippingPathSettings</a>.<a class="xref" href="ClippingPathSettings.html#d1e265238__d1e265469">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLayerOption.html#d1e265624">GraphicLayerOption</a>.<a class="xref" href="GraphicLayerOption.html#d1e265624__d1e265717">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLayer.html#d1e265861">GraphicLayer</a>.<a class="xref" href="GraphicLayer.html#d1e265861__d1e266098">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IMEPreference.html#d1e266551">IMEPreference</a>.<a class="xref" href="IMEPreference.html#d1e266551__d1e266634">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDFExportPreference.html#d1e266778">PDFExportPreference</a>.<a class="xref" href="PDFExportPreference.html#d1e266778__d1e267857">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDFExportPreset.html#d1e268001">PDFExportPreset</a>.<a class="xref" href="PDFExportPreset.html#d1e268001__d1e268955">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDFPlacePreference.html#d1e269423">PDFPlacePreference</a>.<a class="xref" href="PDFPlacePreference.html#d1e269423__d1e269526">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InteractivePDFExportPreference.html#d1e269671">InteractivePDFExportPreference</a>.<a class="xref" href="InteractivePDFExportPreference.html#d1e269671__d1e269971">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TaggedPDFPreference.html#d1e270115">TaggedPDFPreference</a>.<a class="xref" href="TaggedPDFPreference.html#d1e270115__d1e270193">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EndnoteOption.html#d1e270337">EndnoteOption</a>.<a class="xref" href="EndnoteOption.html#d1e270337__d1e270617">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageItemDefault.html#d1e270761">PageItemDefault</a>.<a class="xref" href="PageItemDefault.html#d1e270761__d1e271336">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectExportOption.html#d1e271528">ObjectExportOption</a>.<a class="xref" href="ObjectExportOption.html#d1e271528__d1e271913">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextEditingPreference.html#d1e272068">TextEditingPreference</a>.<a class="xref" href="TextEditingPreference.html#d1e272068__d1e272181">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MojikumiUiPreference.html#d1e272326">MojikumiUiPreference</a>.<a class="xref" href="MojikumiUiPreference.html#d1e272326__d1e272536">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FontLockingPreference.html#d1e272680">FontLockingPreference</a>.<a class="xref" href="FontLockingPreference.html#d1e272680__d1e272763">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DictionaryPreference.html#d1e272907">DictionaryPreference</a>.<a class="xref" href="DictionaryPreference.html#d1e272907__d1e273005">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PolygonPreference.html#d1e273149">PolygonPreference</a>.<a class="xref" href="PolygonPreference.html#d1e273149__d1e273240">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SpellPreference.html#d1e273384">SpellPreference</a>.<a class="xref" href="SpellPreference.html#d1e273384__d1e273586">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AutoCorrectPreference.html#d1e273730">AutoCorrectPreference</a>.<a class="xref" href="AutoCorrectPreference.html#d1e273730__d1e273813">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SmartGuidePreference.html#d1e273958">SmartGuidePreference</a>.<a class="xref" href="SmartGuidePreference.html#d1e273958__d1e274093">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPSImportPreference.html#d1e274237">EPSImportPreference</a>.<a class="xref" href="EPSImportPreference.html#d1e274237__d1e274330">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImportedPageAttribute.html#d1e274474">ImportedPageAttribute</a>.<a class="xref" href="ImportedPageAttribute.html#d1e274474__d1e274557">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StrokeFillProxySetting.html#d1e274701">StrokeFillProxySetting</a>.<a class="xref" href="StrokeFillProxySetting.html#d1e274701__d1e274814">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AdjustLayoutPreference.html#d1e274958">AdjustLayoutPreference</a>.<a class="xref" href="AdjustLayoutPreference.html#d1e274958__d1e275100">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Preference.html#d1e275244">Preference</a>.<a class="xref" href="Preference.html#d1e275244__d1e275665">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ScriptPreference.html#d1e276072">ScriptPreference</a>.<a class="xref" href="ScriptPreference.html#d1e276072__d1e276226">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ColorSetting.html#d1e276370">ColorSetting</a>.<a class="xref" href="ColorSetting.html#d1e276370__d1e276644">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeTextOption.html#d1e276788">FindChangeTextOption</a>.<a class="xref" href="FindChangeTextOption.html#d1e276788__d1e276972">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeGrepOption.html#d1e277116">FindChangeGrepOption</a>.<a class="xref" href="FindChangeGrepOption.html#d1e277116__d1e277260">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeGlyphOption.html#d1e277404">FindChangeGlyphOption</a>.<a class="xref" href="FindChangeGlyphOption.html#d1e277404__d1e277527">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeObjectOption.html#d1e277672">FindChangeObjectOption</a>.<a class="xref" href="FindChangeObjectOption.html#d1e277672__d1e277795">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeTransliterateOption.html#d1e277939">FindChangeTransliterateOption</a>.<a class="xref" href="FindChangeTransliterateOption.html#d1e277939__d1e278103">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindTextPreference.html#d1e278247">FindTextPreference</a>.<a class="xref" href="FindTextPreference.html#d1e278247__d1e282955">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindGrepPreference.html#d1e283099">FindGrepPreference</a>.<a class="xref" href="FindGrepPreference.html#d1e283099__d1e287807">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindGlyphPreference.html#d1e287951">FindGlyphPreference</a>.<a class="xref" href="FindGlyphPreference.html#d1e287951__d1e288101">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindObjectPreference.html#d1e288245">FindObjectPreference</a>.<a class="xref" href="FindObjectPreference.html#d1e288245__d1e290700">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindTransliteratePreference.html#d1e290856">FindTransliteratePreference</a>.<a class="xref" href="FindTransliteratePreference.html#d1e290856__d1e295071">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChangeTextPreference.html#d1e295215">ChangeTextPreference</a>.<a class="xref" href="ChangeTextPreference.html#d1e295215__d1e299964">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChangeGrepPreference.html#d1e300108">ChangeGrepPreference</a>.<a class="xref" href="ChangeGrepPreference.html#d1e300108__d1e304857">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChangeGlyphPreference.html#d1e305001">ChangeGlyphPreference</a>.<a class="xref" href="ChangeGlyphPreference.html#d1e305001__d1e305129">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChangeObjectPreference.html#d1e305273">ChangeObjectPreference</a>.<a class="xref" href="ChangeObjectPreference.html#d1e305273__d1e307728">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChangeTransliteratePreference.html#d1e307883">ChangeTransliteratePreference</a>.<a class="xref" href="ChangeTransliteratePreference.html#d1e307883__d1e312118">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LinkingPreference.html#d1e312263">LinkingPreference</a>.<a class="xref" href="LinkingPreference.html#d1e312263__d1e312366">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InCopyExportOption.html#d1e312510">InCopyExportOption</a>.<a class="xref" href="InCopyExportOption.html#d1e312510__d1e312619">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PrinterPreset.html#d1e312763">PrinterPreset</a>.<a class="xref" href="PrinterPreset.html#d1e312763__d1e313974">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLImportPreference.html#d1e314442">XMLImportPreference</a>.<a class="xref" href="XMLImportPreference.html#d1e314442__d1e314659">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLExportPreference.html#d1e314803">XMLExportPreference</a>.<a class="xref" href="XMLExportPreference.html#d1e314803__d1e315075">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLPreference.html#d1e315220">XMLPreference</a>.<a class="xref" href="XMLPreference.html#d1e315220__d1e315427">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ExportForWebPreference.html#d1e315571">ExportForWebPreference</a>.<a class="xref" href="ExportForWebPreference.html#d1e315571__d1e315720">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AnchoredObjectDefault.html#d1e315864">AnchoredObjectDefault</a>.<a class="xref" href="AnchoredObjectDefault.html#d1e315864__d1e316000">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AnchoredObjectSetting.html#d1e316144">AnchoredObjectSetting</a>.<a class="xref" href="AnchoredObjectSetting.html#d1e316144__d1e316458">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BaselineFrameGridOption.html#d1e316636">BaselineFrameGridOption</a>.<a class="xref" href="BaselineFrameGridOption.html#d1e316636__d1e316800">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FootnoteOption.html#d1e316944">FootnoteOption</a>.<a class="xref" href="FootnoteOption.html#d1e316944__d1e317653">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageNumberVariablePreference.html#d1e317798">PageNumberVariablePreference</a>.<a class="xref" href="PageNumberVariablePreference.html#d1e317798__d1e317901">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChapterNumberVariablePreference.html#d1e318045">ChapterNumberVariablePreference</a>.<a class="xref" href="ChapterNumberVariablePreference.html#d1e318045__d1e318138">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DateVariablePreference.html#d1e318282">DateVariablePreference</a>.<a class="xref" href="DateVariablePreference.html#d1e318282__d1e318375">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FileNameVariablePreference.html#d1e318519">FileNameVariablePreference</a>.<a class="xref" href="FileNameVariablePreference.html#d1e318519__d1e318622">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MatchCharacterStylePreference.html#d1e318766">MatchCharacterStylePreference</a>.<a class="xref" href="MatchCharacterStylePreference.html#d1e318766__d1e318894">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MatchParagraphStylePreference.html#d1e319038">MatchParagraphStylePreference</a>.<a class="xref" href="MatchParagraphStylePreference.html#d1e319038__d1e319166">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CustomTextVariablePreference.html#d1e319311">CustomTextVariablePreference</a>.<a class="xref" href="CustomTextVariablePreference.html#d1e319311__d1e319394">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CaptionMetadataVariablePreference.html#d1e319538">CaptionMetadataVariablePreference</a>.<a class="xref" href="CaptionMetadataVariablePreference.html#d1e319538__d1e319631">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GridDataInformation.html#d1e319775">GridDataInformation</a>.<a class="xref" href="GridDataInformation.html#d1e319775__d1e320015">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LayoutGridDataInformation.html#d1e320159">LayoutGridDataInformation</a>.<a class="xref" href="LayoutGridDataInformation.html#d1e320159__d1e320317">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StoryGridDataInformation.html#d1e320461">StoryGridDataInformation</a>.<a class="xref" href="StoryGridDataInformation.html#d1e320461__d1e320680">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CjkGridPreference.html#d1e320824">CjkGridPreference</a>.<a class="xref" href="CjkGridPreference.html#d1e320824__d1e321011">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GridPrintingPreference.html#d1e321156">GridPrintingPreference</a>.<a class="xref" href="GridPrintingPreference.html#d1e321156__d1e321279">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GalleyPreference.html#d1e321423">GalleyPreference</a>.<a class="xref" href="GalleyPreference.html#d1e321423__d1e321675">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FlattenerPreset.html#d1e321819">FlattenerPreset</a>.<a class="xref" href="FlattenerPreset.html#d1e321819__d1e322002">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FlattenerPreference.html#d1e322544">FlattenerPreference</a>.<a class="xref" href="FlattenerPreference.html#d1e322544__d1e322689">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransparencyPreference.html#d1e322833">TransparencyPreference</a>.<a class="xref" href="TransparencyPreference.html#d1e322833__d1e322939">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransparencySetting.html#d1e323084">TransparencySetting</a>.<a class="xref" href="TransparencySetting.html#d1e323084__d1e323418">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StrokeTransparencySetting.html#d1e323562">StrokeTransparencySetting</a>.<a class="xref" href="StrokeTransparencySetting.html#d1e323562__d1e323896">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FillTransparencySetting.html#d1e324040">FillTransparencySetting</a>.<a class="xref" href="FillTransparencySetting.html#d1e324040__d1e324374">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BlendingSetting.html#d1e324518">BlendingSetting</a>.<a class="xref" href="BlendingSetting.html#d1e324518__d1e324640">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DropShadowSetting.html#d1e324784">DropShadowSetting</a>.<a class="xref" href="DropShadowSetting.html#d1e324784__d1e325056">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FeatherSetting.html#d1e325200">FeatherSetting</a>.<a class="xref" href="FeatherSetting.html#d1e325200__d1e325345">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InnerShadowSetting.html#d1e325490">InnerShadowSetting</a>.<a class="xref" href="InnerShadowSetting.html#d1e325490__d1e325741">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="OuterGlowSetting.html#d1e325885">OuterGlowSetting</a>.<a class="xref" href="OuterGlowSetting.html#d1e325885__d1e326065">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InnerGlowSetting.html#d1e326209">InnerGlowSetting</a>.<a class="xref" href="InnerGlowSetting.html#d1e326209__d1e326399">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BevelAndEmbossSetting.html#d1e326543">BevelAndEmbossSetting</a>.<a class="xref" href="BevelAndEmbossSetting.html#d1e326543__d1e326821">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="SatinSetting.html#d1e326965">SatinSetting</a>.<a class="xref" href="SatinSetting.html#d1e326965__d1e327150">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ContentTransparencySetting.html#d1e327294">ContentTransparencySetting</a>.<a class="xref" href="ContentTransparencySetting.html#d1e327294__d1e327628">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DirectionalFeatherSetting.html#d1e327773">DirectionalFeatherSetting</a>.<a class="xref" href="DirectionalFeatherSetting.html#d1e327773__d1e327990">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GradientFeatherSetting.html#d1e328134">GradientFeatherSetting</a>.<a class="xref" href="GradientFeatherSetting.html#d1e328134__d1e328328">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeTransparencySetting.html#d1e328472">FindChangeTransparencySetting</a>.<a class="xref" href="FindChangeTransparencySetting.html#d1e328472__d1e328651">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeStrokeTransparencySetting.html#d1e328795">FindChangeStrokeTransparencySetting</a>.<a class="xref" href="FindChangeStrokeTransparencySetting.html#d1e328795__d1e328974">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeFillTransparencySetting.html#d1e329118">FindChangeFillTransparencySetting</a>.<a class="xref" href="FindChangeFillTransparencySetting.html#d1e329118__d1e329297">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeContentTransparencySetting.html#d1e329441">FindChangeContentTransparencySetting</a>.<a class="xref" href="FindChangeContentTransparencySetting.html#d1e329441__d1e329620">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeBlendingSetting.html#d1e329765">FindChangeBlendingSetting</a>.<a class="xref" href="FindChangeBlendingSetting.html#d1e329765__d1e329941">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeDropShadowSetting.html#d1e330085">FindChangeDropShadowSetting</a>.<a class="xref" href="FindChangeDropShadowSetting.html#d1e330085__d1e330499">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeFeatherSetting.html#d1e330643">FindChangeFeatherSetting</a>.<a class="xref" href="FindChangeFeatherSetting.html#d1e330643__d1e330857">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeInnerShadowSetting.html#d1e331001">FindChangeInnerShadowSetting</a>.<a class="xref" href="FindChangeInnerShadowSetting.html#d1e331001__d1e331374">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeOuterGlowSetting.html#d1e331518">FindChangeOuterGlowSetting</a>.<a class="xref" href="FindChangeOuterGlowSetting.html#d1e331518__d1e331811">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeInnerGlowSetting.html#d1e331955">FindChangeInnerGlowSetting</a>.<a class="xref" href="FindChangeInnerGlowSetting.html#d1e331955__d1e332268">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeBevelAndEmbossSetting.html#d1e332413">FindChangeBevelAndEmbossSetting</a>.<a class="xref" href="FindChangeBevelAndEmbossSetting.html#d1e332413__d1e332885">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeSatinSetting.html#d1e333029">FindChangeSatinSetting</a>.<a class="xref" href="FindChangeSatinSetting.html#d1e333029__d1e333286">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeDirectionalFeatherSetting.html#d1e333430">FindChangeDirectionalFeatherSetting</a>.<a class="xref" href="FindChangeDirectionalFeatherSetting.html#d1e333430__d1e333725">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FindChangeGradientFeatherSetting.html#d1e333869">FindChangeGradientFeatherSetting</a>.<a class="xref" href="FindChangeGradientFeatherSetting.html#d1e333869__d1e334100">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextImportPreference.html#d1e334244">TextImportPreference</a>.<a class="xref" href="TextImportPreference.html#d1e334244__d1e334388">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextExportPreference.html#d1e334532">TextExportPreference</a>.<a class="xref" href="TextExportPreference.html#d1e334532__d1e334615">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="WordRTFImportPreference.html#d1e334760">WordRTFImportPreference</a>.<a class="xref" href="WordRTFImportPreference.html#d1e334760__d1e334985">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TaggedTextExportPreference.html#d1e335129">TaggedTextExportPreference</a>.<a class="xref" href="TaggedTextExportPreference.html#d1e335129__d1e335212">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TaggedTextImportPreference.html#d1e335356">TaggedTextImportPreference</a>.<a class="xref" href="TaggedTextImportPreference.html#d1e335356__d1e335449">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ExcelImportPreference.html#d1e335593">ExcelImportPreference</a>.<a class="xref" href="ExcelImportPreference.html#d1e335593__d1e335767">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MetadataPreference.html#d1e335911">MetadataPreference</a>.<a class="xref" href="MetadataPreference.html#d1e335911__d1e336108">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DisplayPerformancePreference.html#d1e336488">DisplayPerformancePreference</a>.<a class="xref" href="DisplayPerformancePreference.html#d1e336488__d1e336581">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DisplaySetting.html#d1e336726">DisplaySetting</a>.<a class="xref" href="DisplaySetting.html#d1e336726__d1e336846">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GpuPerformancePreference.html#d1e337252">GpuPerformancePreference</a>.<a class="xref" href="GpuPerformancePreference.html#d1e337252__d1e337335">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLViewPreference.html#d1e337479">XMLViewPreference</a>.<a class="xref" href="XMLViewPreference.html#d1e337479__d1e337607">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightOption.html#d1e337751">PreflightOption</a>.<a class="xref" href="PreflightOption.html#d1e337751__d1e337920">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightBookOption.html#d1e338064">PreflightBookOption</a>.<a class="xref" href="PreflightBookOption.html#d1e338064__d1e338212">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PNGExportPreference.html#d1e338357">PNGExportPreference</a>.<a class="xref" href="PNGExportPreference.html#d1e338357__d1e338525">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ButtonPreference.html#d1e338669">ButtonPreference</a>.<a class="xref" href="ButtonPreference.html#d1e338669__d1e338747">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="WatermarkPreference.html#d1e338891">WatermarkPreference</a>.<a class="xref" href="WatermarkPreference.html#d1e338891__d1e339137">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GeneralPreference.html#d1e339281">GeneralPreference</a>.<a class="xref" href="GeneralPreference.html#d1e339281__d1e339815">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ClipboardPreference.html#d1e339959">ClipboardPreference</a>.<a class="xref" href="ClipboardPreference.html#d1e339959__d1e340072">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformPreference.html#d1e340216">TransformPreference</a>.<a class="xref" href="TransformPreference.html#d1e340216__d1e340339">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NotePreference.html#d1e340484">NotePreference</a>.<a class="xref" href="NotePreference.html#d1e340484__d1e340619">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TrackChangesPreference.html#d1e340763">TrackChangesPreference</a>.<a class="xref" href="TrackChangesPreference.html#d1e340763__d1e341143">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="JPEGExportPreference.html#d1e341287">JPEGExportPreference</a>.<a class="xref" href="JPEGExportPreference.html#d1e341287__d1e341465">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergePreference.html#d1e341609">DataMergePreference</a>.<a class="xref" href="DataMergePreference.html#d1e341609__d1e341837">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMergeOption.html#d1e342005">DataMergeOption</a>.<a class="xref" href="DataMergeOption.html#d1e342005__d1e342133">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DataMerge.html#d1e342277">DataMerge</a>.<a class="xref" href="DataMerge.html#d1e342277__d1e342370">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ChapterNumberPreference.html#d1e342600">ChapterNumberPreference</a>.<a class="xref" href="ChapterNumberPreference.html#d1e342600__d1e342703">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleObjectEffectsCategorySettings.html#d1e342847">ObjectStyleObjectEffectsCategorySettings</a>.<a class="xref" href="ObjectStyleObjectEffectsCategorySettings.html#d1e342847__d1e343011">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleStrokeEffectsCategorySettings.html#d1e343155">ObjectStyleStrokeEffectsCategorySettings</a>.<a class="xref" href="ObjectStyleStrokeEffectsCategorySettings.html#d1e343155__d1e343319">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleFillEffectsCategorySettings.html#d1e343463">ObjectStyleFillEffectsCategorySettings</a>.<a class="xref" href="ObjectStyleFillEffectsCategorySettings.html#d1e343463__d1e343627">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleContentEffectsCategorySettings.html#d1e343771">ObjectStyleContentEffectsCategorySettings</a>.<a class="xref" href="ObjectStyleContentEffectsCategorySettings.html#d1e343771__d1e343935">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GrabberPreference.html#d1e344079">GrabberPreference</a>.<a class="xref" href="GrabberPreference.html#d1e344079__d1e344152">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TypeContextualUiPreference.html#d1e344297">TypeContextualUiPreference</a>.<a class="xref" href="TypeContextualUiPreference.html#d1e344297__d1e344380">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AlignDistributePreference.html#d1e344524">AlignDistributePreference</a>.<a class="xref" href="AlignDistributePreference.html#d1e344524__d1e344655">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AnimationSetting.html#d1e344799">AnimationSetting</a>.<a class="xref" href="AnimationSetting.html#d1e344799__d1e345321">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ConditionalTextPreference.html#d1e345507">ConditionalTextPreference</a>.<a class="xref" href="ConditionalTextPreference.html#d1e345507__d1e345595">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPubExportPreference.html#d1e345739">EPubExportPreference</a>.<a class="xref" href="EPubExportPreference.html#d1e345739__d1e346276">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HTMLExportPreference.html#d1e346420">HTMLExportPreference</a>.<a class="xref" href="HTMLExportPreference.html#d1e346420__d1e346759">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPubFixedLayoutExportPreference.html#d1e346904">EPubFixedLayoutExportPreference</a>.<a class="xref" href="EPubFixedLayoutExportPreference.html#d1e346904__d1e347219">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPubExportPreviewAppPreference.html#d1e347363">EPubExportPreviewAppPreference</a>.<a class="xref" href="EPubExportPreviewAppPreference.html#d1e347363__d1e347484">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HTMLFXLExportPreference.html#d1e347700">HTMLFXLExportPreference</a>.<a class="xref" href="HTMLFXLExportPreference.html#d1e347700__d1e347783">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PublishExportPreference.html#d1e347927">PublishExportPreference</a>.<a class="xref" href="PublishExportPreference.html#d1e347927__d1e348122">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LinkedStoryOption.html#d1e348266">LinkedStoryOption</a>.<a class="xref" href="LinkedStoryOption.html#d1e348266__d1e348384">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ParaStyleMapping.html#d1e348528">ParaStyleMapping</a>.<a class="xref" href="ParaStyleMapping.html#d1e348528__d1e348643">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CellStyleMapping.html#d1e349109">CellStyleMapping</a>.<a class="xref" href="CellStyleMapping.html#d1e349109__d1e349224">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CharStyleMapping.html#d1e349689">CharStyleMapping</a>.<a class="xref" href="CharStyleMapping.html#d1e349689__d1e349804">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TableStyleMapping.html#d1e350269">TableStyleMapping</a>.<a class="xref" href="TableStyleMapping.html#d1e350269__d1e350384">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LinkedPageItemOption.html#d1e350850">LinkedPageItemOption</a>.<a class="xref" href="LinkedPageItemOption.html#d1e350850__d1e351144">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightRule.html#d1e351288">PreflightRule</a>.<a class="xref" href="PreflightRule.html#d1e351288__d1e351398">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RuleDataObject.html#d1e351850">RuleDataObject</a>.<a class="xref" href="RuleDataObject.html#d1e351850__d1e352062">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightRuleInstance.html#d1e352671">PreflightRuleInstance</a>.<a class="xref" href="PreflightRuleInstance.html#d1e352671__d1e352805">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightProfile.html#d1e353347">PreflightProfile</a>.<a class="xref" href="PreflightProfile.html#d1e353347__d1e353483">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightProcess.html#d1e354077">PreflightProcess</a>.<a class="xref" href="PreflightProcess.html#d1e354077__d1e354253">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PreflightProfileRule.html#d1e354772">PreflightProfileRule</a>.<a class="xref" href="PreflightProfileRule.html#d1e354772__d1e354903">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StrokeStyle.html#d1e355445">StrokeStyle</a>.<a class="xref" href="StrokeStyle.html#d1e355445__d1e355550">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DashedStrokeStyle.html#d1e356041">DashedStrokeStyle</a>.<a class="xref" href="DashedStrokeStyle.html#d1e356041__d1e356193">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DottedStrokeStyle.html#d1e356708">DottedStrokeStyle</a>.<a class="xref" href="DottedStrokeStyle.html#d1e356708__d1e356849">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StripedStrokeStyle.html#d1e357363">StripedStrokeStyle</a>.<a class="xref" href="StripedStrokeStyle.html#d1e357363__d1e357489">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TOCStyle.html#d1e358003">TOCStyle</a>.<a class="xref" href="TOCStyle.html#d1e358003__d1e358215">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TOCStyleEntry.html#d1e358758">TOCStyleEntry</a>.<a class="xref" href="TOCStyleEntry.html#d1e358758__d1e358939">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Cell.html#d1e359407">Cell</a>.<a class="xref" href="Cell.html#d1e359407__d1e361392">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Table.html#d1e362284">Table</a>.<a class="xref" href="Table.html#d1e362284__d1e364411">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Column.html#d1e365376">Column</a>.<a class="xref" href="Column.html#d1e365376__d1e366914">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Row.html#d1e367780">Row</a>.<a class="xref" href="Row.html#d1e367780__d1e369318">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TableStyle.html#d1e370184">TableStyle</a>.<a class="xref" href="TableStyle.html#d1e370184__d1e371830">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TableStyleGroup.html#d1e372471">TableStyleGroup</a>.<a class="xref" href="TableStyleGroup.html#d1e372471__d1e372614">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CellStyle.html#d1e373264">CellStyle</a>.<a class="xref" href="CellStyle.html#d1e373264__d1e374952">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CellStyleGroup.html#d1e375602">CellStyleGroup</a>.<a class="xref" href="CellStyleGroup.html#d1e375602__d1e375745">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NestedLineStyle.html#d1e376396">NestedLineStyle</a>.<a class="xref" href="NestedLineStyle.html#d1e376396__d1e376558">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NestedGrepStyle.html#d1e376993">NestedGrepStyle</a>.<a class="xref" href="NestedGrepStyle.html#d1e376993__d1e377145">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Text.html#d1e377580">Text</a>.<a class="xref" href="Text.html#d1e377580__d1e382653">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Character.html#d1e384489">Character</a>.<a class="xref" href="Character.html#d1e384489__d1e389565">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Word.html#d1e391400">Word</a>.<a class="xref" href="Word.html#d1e391400__d1e396476">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Line.html#d1e398311">Line</a>.<a class="xref" href="Line.html#d1e398311__d1e403387">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextColumn.html#d1e405223">TextColumn</a>.<a class="xref" href="TextColumn.html#d1e405223__d1e410299">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Paragraph.html#d1e412134">Paragraph</a>.<a class="xref" href="Paragraph.html#d1e412134__d1e417226">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextStyleRange.html#d1e419061">TextStyleRange</a>.<a class="xref" href="TextStyleRange.html#d1e419061__d1e424137">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="InsertionPoint.html#d1e425973">InsertionPoint</a>.<a class="xref" href="InsertionPoint.html#d1e425973__d1e431060">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextFrame.html#d1e432938">TextFrame</a>.<a class="xref" href="TextFrame.html#d1e432938__d1e434654">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Story.html#d1e437428">Story</a>.<a class="xref" href="Story.html#d1e437428__d1e442522">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ParagraphStyle.html#d1e443726">ParagraphStyle</a>.<a class="xref" href="ParagraphStyle.html#d1e443726__d1e448185">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CharacterStyle.html#d1e448914">CharacterStyle</a>.<a class="xref" href="CharacterStyle.html#d1e448914__d1e452370">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TabStop.html#d1e453085">TabStop</a>.<a class="xref" href="TabStop.html#d1e453085__d1e453261">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NestedStyle.html#d1e453697">NestedStyle</a>.<a class="xref" href="NestedStyle.html#d1e453697__d1e453879">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Endnote.html#d1e454314">Endnote</a>.<a class="xref" href="Endnote.html#d1e454314__d1e454527">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EndnoteRange.html#d1e455064">EndnoteRange</a>.<a class="xref" href="EndnoteRange.html#d1e455064__d1e455291">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EndnoteTextFrame.html#d1e455801">EndnoteTextFrame</a>.<a class="xref" href="EndnoteTextFrame.html#d1e455801__d1e457480">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Language.html#d1e460254">Language</a>.<a class="xref" href="Language.html#d1e460254__d1e460415">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LanguageWithVendors.html#d1e460919">LanguageWithVendors</a>.<a class="xref" href="LanguageWithVendors.html#d1e460919__d1e461150">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Font.html#d1e461678">Font</a>.<a class="xref" href="Font.html#d1e461678__d1e461956">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="KinsokuTable.html#d1e462447">KinsokuTable</a>.<a class="xref" href="KinsokuTable.html#d1e462447__d1e462593">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MojikumiTable.html#d1e463135">MojikumiTable</a>.<a class="xref" href="MojikumiTable.html#d1e463135__d1e463319">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HyphenationException.html#d1e463862">HyphenationException</a>.<a class="xref" href="HyphenationException.html#d1e463862__d1e463966">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="UserDictionary.html#d1e464460">UserDictionary</a>.<a class="xref" href="UserDictionary.html#d1e464460__d1e464564">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AutoCorrectTable.html#d1e465058">AutoCorrectTable</a>.<a class="xref" href="AutoCorrectTable.html#d1e465058__d1e465157">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Change.html#d1e465587">Change</a>.<a class="xref" href="Change.html#d1e465587__d1e465804">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextPath.html#d1e466216">TextPath</a>.<a class="xref" href="TextPath.html#d1e466216__d1e466680">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Note.html#d1e467413">Note</a>.<a class="xref" href="Note.html#d1e467413__d1e467692">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Footnote.html#d1e468305">Footnote</a>.<a class="xref" href="Footnote.html#d1e468305__d1e468709">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextVariable.html#d1e469283">TextVariable</a>.<a class="xref" href="TextVariable.html#d1e469283__d1e469451">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextVariableInstance.html#d1e469921">TextVariableInstance</a>.<a class="xref" href="TextVariableInstance.html#d1e469921__d1e470088">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StyleExportTagMap.html#d1e470746">StyleExportTagMap</a>.<a class="xref" href="StyleExportTagMap.html#d1e470746__d1e470861">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ParagraphStyleGroup.html#d1e471336">ParagraphStyleGroup</a>.<a class="xref" href="ParagraphStyleGroup.html#d1e471336__d1e471479">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CharacterStyleGroup.html#d1e472129">CharacterStyleGroup</a>.<a class="xref" href="CharacterStyleGroup.html#d1e472129__d1e472272">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CompositeFont.html#d1e472923">CompositeFont</a>.<a class="xref" href="CompositeFont.html#d1e472923__d1e473038">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CompositeFontEntry.html#d1e473570">CompositeFontEntry</a>.<a class="xref" href="CompositeFontEntry.html#d1e473570__d1e473772">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NamedGrid.html#d1e474304">NamedGrid</a>.<a class="xref" href="NamedGrid.html#d1e474304__d1e474429">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IndexingSortOption.html#d1e474962">IndexingSortOption</a>.<a class="xref" href="IndexingSortOption.html#d1e474962__d1e475087">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Bullet.html#d1e475516">Bullet</a>.<a class="xref" href="Bullet.html#d1e475516__d1e475737">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NumberingRestartPolicy.html#d1e475881">NumberingRestartPolicy</a>.<a class="xref" href="NumberingRestartPolicy.html#d1e475881__d1e476051">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="NumberingList.html#d1e476195">NumberingList</a>.<a class="xref" href="NumberingList.html#d1e476195__d1e476320">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ObjectStyleGroup.html#d1e476896">ObjectStyleGroup</a>.<a class="xref" href="ObjectStyleGroup.html#d1e476896__d1e477039">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Condition.html#d1e477648">Condition</a>.<a class="xref" href="Condition.html#d1e477648__d1e477806">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="HiddenText.html#d1e478361">HiddenText</a>.<a class="xref" href="HiddenText.html#d1e478361__d1e478589">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ConditionSet.html#d1e479094">ConditionSet</a>.<a class="xref" href="ConditionSet.html#d1e479094__d1e479225">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PagesPanel.html#d1e479785">PagesPanel</a>.<a class="xref" href="PagesPanel.html#d1e479785__d1e479990">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="LibraryPanel.html#d1e480134">LibraryPanel</a>.<a class="xref" href="LibraryPanel.html#d1e480134__d1e480282">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MenuAction.html#d1e480485">MenuAction</a>.<a class="xref" href="MenuAction.html#d1e480485__d1e480655">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ScriptMenuAction.html#d1e481165">ScriptMenuAction</a>.<a class="xref" href="ScriptMenuAction.html#d1e481165__d1e481363">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Menu.html#d1e481910">Menu</a>.<a class="xref" href="Menu.html#d1e481910__d1e482058">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MenuElement.html#d1e482487">MenuElement</a>.<a class="xref" href="MenuElement.html#d1e482487__d1e482562">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Submenu.html#d1e482975">Submenu</a>.<a class="xref" href="Submenu.html#d1e482975__d1e483132">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MenuItem.html#d1e483622">MenuItem</a>.<a class="xref" href="MenuItem.html#d1e483622__d1e483761">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MenuSeparator.html#d1e484279">MenuSeparator</a>.<a class="xref" href="MenuSeparator.html#d1e484279__d1e484367">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Panel.html#d1e484848">Panel</a>.<a class="xref" href="Panel.html#d1e484848__d1e484938">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Dialog.html#d1e485367">Dialog</a>.<a class="xref" href="Dialog.html#d1e485367__d1e485487">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Widget.html#d1e486029">Widget</a>.<a class="xref" href="Widget.html#d1e486029__d1e486140">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextEditbox.html#d1e486570">TextEditbox</a>.<a class="xref" href="TextEditbox.html#d1e486570__d1e486688">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StaticText.html#d1e487140">StaticText</a>.<a class="xref" href="StaticText.html#d1e487140__d1e487268">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Dropdown.html#d1e487720">Dropdown</a>.<a class="xref" href="Dropdown.html#d1e487720__d1e487850">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="CheckboxControl.html#d1e488303">CheckboxControl</a>.<a class="xref" href="CheckboxControl.html#d1e488303__d1e488431">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DialogColumn.html#d1e488883">DialogColumn</a>.<a class="xref" href="DialogColumn.html#d1e488883__d1e489171">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RadiobuttonGroup.html#d1e489623">RadiobuttonGroup</a>.<a class="xref" href="RadiobuttonGroup.html#d1e489623__d1e489761">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RadiobuttonControl.html#d1e490214">RadiobuttonControl</a>.<a class="xref" href="RadiobuttonControl.html#d1e490214__d1e490327">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IntegerEditbox.html#d1e490779">IntegerEditbox</a>.<a class="xref" href="IntegerEditbox.html#d1e490779__d1e490948">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="IntegerCombobox.html#d1e491400">IntegerCombobox</a>.<a class="xref" href="IntegerCombobox.html#d1e491400__d1e491581">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EnablingGroup.html#d1e492034">EnablingGroup</a>.<a class="xref" href="EnablingGroup.html#d1e492034__d1e492355">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AngleCombobox.html#d1e492807">AngleCombobox</a>.<a class="xref" href="AngleCombobox.html#d1e492807__d1e492988">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PercentCombobox.html#d1e493440">PercentCombobox</a>.<a class="xref" href="PercentCombobox.html#d1e493440__d1e493621">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RealEditbox.html#d1e494074">RealEditbox</a>.<a class="xref" href="RealEditbox.html#d1e494074__d1e494243">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PercentEditbox.html#d1e494695">PercentEditbox</a>.<a class="xref" href="PercentEditbox.html#d1e494695__d1e494864">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="AngleEditbox.html#d1e495316">AngleEditbox</a>.<a class="xref" href="AngleEditbox.html#d1e495316__d1e495485">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="RealCombobox.html#d1e495938">RealCombobox</a>.<a class="xref" href="RealCombobox.html#d1e495938__d1e496119">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MeasurementCombobox.html#d1e496571">MeasurementCombobox</a>.<a class="xref" href="MeasurementCombobox.html#d1e496571__d1e496762">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="MeasurementEditbox.html#d1e497214">MeasurementEditbox</a>.<a class="xref" href="MeasurementEditbox.html#d1e497214__d1e497393">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="BorderPanel.html#d1e497846">BorderPanel</a>.<a class="xref" href="BorderPanel.html#d1e497846__d1e498147">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DialogRow.html#d1e498599">DialogRow</a>.<a class="xref" href="DialogRow.html#d1e498599__d1e498872">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLElement.html#d1e499324">XMLElement</a>.<a class="xref" href="XMLElement.html#d1e499324__d1e499752">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLAttribute.html#d1e501453">XMLAttribute</a>.<a class="xref" href="XMLAttribute.html#d1e501453__d1e501543">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLTag.html#d1e502076">XMLTag</a>.<a class="xref" href="XMLTag.html#d1e502076__d1e502203">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLImportMap.html#d1e502790">XMLImportMap</a>.<a class="xref" href="XMLImportMap.html#d1e502790__d1e502911">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLExportMap.html#d1e503403">XMLExportMap</a>.<a class="xref" href="XMLExportMap.html#d1e503403__d1e503554">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ValidationError.html#d1e504045">ValidationError</a>.<a class="xref" href="ValidationError.html#d1e504045__d1e504145">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLComment.html#d1e504551">XMLComment</a>.<a class="xref" href="XMLComment.html#d1e504551__d1e504659">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLInstruction.html#d1e505223">XMLInstruction</a>.<a class="xref" href="XMLInstruction.html#d1e505223__d1e505341">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLItem.html#d1e505914">XMLItem</a>.<a class="xref" href="XMLItem.html#d1e505914__d1e505999">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="DTD.html#d1e506464">DTD</a>.<a class="xref" href="DTD.html#d1e506464__d1e506597">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XmlStory.html#d1e507053">XmlStory</a>.<a class="xref" href="XmlStory.html#d1e507053__d1e512136">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLRuleProcessor.html#d1e513069">XMLRuleProcessor</a>.<a class="xref" href="XMLRuleProcessor.html#d1e513069__d1e513191">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="XMLRuleMatchData.html#d1e513813">XMLRuleMatchData</a>.<a class="xref" href="XMLRuleMatchData.html#d1e513813__d1e513905">addEventListener</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28864">add</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListener.html#d1e26498">EventListener</a>.<a class="xref" href="EventListener.html#d1e26498__d1e28754">getElements</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28929">anyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28949">everyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29137">nextItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29160">previousItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29005">itemByID</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28972">item</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28841">[]</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29028">itemByName</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29051">itemByRange</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e28962">firstItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29116">lastItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EventListeners.html#d1e28822">EventListeners</a>.<a class="xref" href="EventListeners.html#d1e28822__d1e29127">middleItem</a>()</p>
+
+      </div>
+
+   </div>
+
+</body>
+</html>
